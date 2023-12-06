@@ -52,6 +52,7 @@ async findproducts(name: string) {
     return products;
   }
 ```
+Hiermee krijgt de koopjesjager de gevonden producten uit de database te zien wanneer deze aan de lijst worden toegevoegd.
 
 ## Agile method
 Dit project word door middel van sprints ingeplant. Deze sprints duren 2 weken. Hierin worden user stories gemaakt en de taken die bij de user stories horen. Deze planning word door middel van jira bijgehouden. 

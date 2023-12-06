@@ -58,3 +58,30 @@ Hiermee krijgt de koopjesjager de gevonden producten uit de database te zien wan
 Dit project word door middel van sprints ingeplant. Deze sprints duren 2 weken. Hierin worden user stories gemaakt en de taken die bij de user stories horen. Deze planning word door middel van jira bijgehouden. 
 Een sprintplanning kan er als volgende uitzien:
 ![image](https://github.com/remcp/koopjesjager-backend/assets/114666486/47b6e822-caf8-410b-9924-345c78f32cec)
+
+## software quality
+In de back-end worden tests geschreven die checken of de code naar behoren werkt. Deze tests worden iedere push uitgevoerd zodat meteen duidelijk word wanneer er iets breekt met een update. een test kan er als volgt uizien.
+```
+describe('findfive', () => {
+  it('should find products by name', async () => {
+    // Mock data
+    const productName = 'melk';
+        const mockProducts = [
+            { id: 1, name: 'Product 1', price: 20, date: new Date() },
+            // Add more mocked products as needed for your test case
+        ];
+
+
+    // Mock the Prisma service method
+    jest.spyOn(service, 'findproducts').mockImplementation(async (name: string) => {
+      // Simulate the service method behavior by returning the mocked products
+      if (name === productName) {
+          return mockProducts;
+      }
+    });
+    const result = await controller.findfive(productName);
+    expect(result).toEqual(mockProducts);
+  });
+});
+```
+Door middel van mock data wordt gechecked of de code nog werkt zoals verwacht.

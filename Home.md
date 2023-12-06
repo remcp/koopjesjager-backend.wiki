@@ -14,7 +14,7 @@ Via de volgende code word in de front-end de back-end aangeroepen
 `export async function fetchProducts(userInput) {
   console.log(userInput);
   try {
-    const response = await fetch(`http://localhost:8000/product/${userInput}`);
+    const response = await fetch('http://localhost:8000/product/${userInput}');
     const responseBody = await response.text();
     console.log(response)
     console.log(responseBody)

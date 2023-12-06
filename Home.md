@@ -32,7 +32,7 @@ export async function fetchProducts(userInput) {
 }
 ```
 
-bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back-end en zal via de controller de volgende code aanroepen.
+Bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back-end en zal via de controller de volgende code aanroepen.
 
 ```
 async findproducts(name: string) {

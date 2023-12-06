@@ -34,7 +34,8 @@ export async function fetchProducts(userInput) {
 
 bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back-end en zal via de controller de volgende code aanroepen.
 
-`async findproducts(name: string) {
+`
+async findproducts(name: string) {
     const products = await this.prisma.product.findMany({
       where: {
         name: {
@@ -49,7 +50,8 @@ bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back
     }
   
     return products;
-  }`
+  }
+`
 
 ## Agile method
 Dit project word door middel van sprints ingeplant. Deze sprints duren 2 weken. Hierin worden user stories gemaakt en de taken die bij de user stories horen. Deze planning word door middel van jira bijgehouden. 

@@ -12,7 +12,7 @@ Een user interact met de front-end door hier producten toe te voegen. De front-e
 
 Via de volgende code word in de front-end de back-end aangeroepen.
 
-`
+```
 export async function fetchProducts(userInput) {
   console.log(userInput);
   try {
@@ -30,11 +30,11 @@ export async function fetchProducts(userInput) {
     throw error;
   }
 }
-`
+```
 
 bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back-end en zal via de controller de volgende code aanroepen.
 
-`
+```
 async findproducts(name: string) {
     const products = await this.prisma.product.findMany({
       where: {
@@ -51,7 +51,7 @@ async findproducts(name: string) {
   
     return products;
   }
-`
+```
 
 ## Agile method
 Dit project word door middel van sprints ingeplant. Deze sprints duren 2 weken. Hierin worden user stories gemaakt en de taken die bij de user stories horen. Deze planning word door middel van jira bijgehouden. 

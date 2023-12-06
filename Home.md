@@ -10,8 +10,10 @@ De webapplicatie laat lijstjes zien van verschillende winkels waar producten kun
 ### Full-stack
 Een user interact met de front-end door hier producten toe te voegen. De front-end haalt de gegevens van de toegevoegde producten op bij de back-end.
 
-Via de volgende code word in de front-end de back-end aangeroepen
-`export async function fetchProducts(userInput) {
+Via de volgende code word in de front-end de back-end aangeroepen.
+
+`
+export async function fetchProducts(userInput) {
   console.log(userInput);
   try {
     const response = await fetch('http://localhost:8000/product/${userInput}');
@@ -27,8 +29,11 @@ Via de volgende code word in de front-end de back-end aangeroepen
     console.error("Error fetching data:", error);
     throw error;
   }
-}`
+}
+`
+
 bijvoorbeeld deze code vraagt om de 5 eerst gevonden producten terug van de back-end en zal via de controller de volgende code aanroepen.
+
 `async findproducts(name: string) {
     const products = await this.prisma.product.findMany({
       where: {
